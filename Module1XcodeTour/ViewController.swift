@@ -9,6 +9,13 @@ import UIKit
 
 class ViewController: UIViewController {
 
+    @IBOutlet weak var valueLabal: UILabel!
+    @IBOutlet weak var inputTextField: UITextField!
+    @IBAction func resultButton(_ sender: Any) {
+        let name = inputTextField.text!
+        valueLabal.text = "Hello, \(name)"
+    }
+    
     override func viewDidLoad() {
         super.viewDidLoad()
         // Do any additional setup after loading the view.
